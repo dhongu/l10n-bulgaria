@@ -4,7 +4,7 @@
     "name": "Bulgaria - City from ZIP",
     "summary": "Bulgarian provinces and localities with postal code, filled in from the ZIP",
     "version": "20.0.1.0.2",
-    "author": "Terrabit",
+    "author": "Terrabit, Dorin Hongu",
     "website": "https://www.terrabit.ro",
     "category": "Localization",
     "countries": ["bg"],
